@@ -1,0 +1,17 @@
+{
+ "name": "rob4_genie",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than random latent actions",
+ "metric": "val PSNR of 8 future frames (dB)",
+ "value": 27.4172,
+ "chance": 23.8492,
+ "first10_loss": 2.27178,
+ "last10_loss": 0.45561,
+ "gpu_h": 0.589,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 09:23",
+ "notes": "Genie (Bruce et al. 2024): latent action model with 8 discrete actions learned from video alone, masked-token dynamics model; present frame repeated 22.69 dB, tokenizer alone 35.86 dB; 25.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 7.6 GiB; seed 777"
+}
